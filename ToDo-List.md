@@ -10,10 +10,8 @@ If you're a C++/Qt developer interested in picking up an item, you're welcome to
 
 ### Filters
 * Allow the execution of programs on the server from a controlled list as a filter action. The mailfile would be piped into the program. Programs could be run as a filter condition, too: the standard output could be taken as the result.
-* Implement "reschedule sending" as an action for outgoing messages. Depends on implementing rescheduling in manitou-mdx.
 
 ### Attachments
-* Add built-in viewers and previewers in thumbnail format for the more common image formats.
 * Browse the messages by their attachments (extension, content-type, date, author).
 * Delete individual attachments (need specific permission).
 
@@ -24,14 +22,10 @@ If you're a C++/Qt developer interested in picking up an item, you're welcome to
 * Forward messages as message/rfc822 attachments.
 * Spell checker (probably [hunspell](http://hunspell.sourceforge.net/))
 
-### Search
-* Add search operators in the search box, to match on subjects, addresses, dates, tags, priority, status...
-
 ### Uncategorized
 * Implement spam as a specific message status with its own visual identification.
 * Browse messages in a calendar view (initial view=each day with its number of messages).
 * On partial body load, put the link to finish the load at the end of the message (in addition to the headers).
-* New mail notification on the desktop.
 * Implement "watched threads".
 * Have a configurable list of words that are permanently highlighted in messages.
 * Add a real addressbook.
